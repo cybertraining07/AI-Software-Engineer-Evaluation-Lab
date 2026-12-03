@@ -1,3 +1,4 @@
+import sys
 import re
 import subprocess
 import time
@@ -14,7 +15,7 @@ def run_tests(project_path: str) -> dict:
 
     try:
         result = subprocess.run(
-            ["python", "-m", "pytest", "-q"],
+            [sys.executable, "-m", "pytest", "-q"],
             cwd=project,
             capture_output=True,
             text=True,
