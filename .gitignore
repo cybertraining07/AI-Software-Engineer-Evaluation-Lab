@@ -43,3 +43,6 @@ data/reports/*
 # Coverage
 .coverage
 htmlcov/
+
+# OpenHands generated task workspaces
+agent_workspaces/
