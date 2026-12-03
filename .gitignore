@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports and artifacts
+data/reports/*
+!data/reports/.gitkeep
+
+# Model checkpoints and large files
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# Coverage
+.coverage
+htmlcov/
