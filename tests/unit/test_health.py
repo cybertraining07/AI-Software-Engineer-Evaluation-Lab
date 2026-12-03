@@ -12,7 +12,7 @@ def test_health_endpoint():
     assert response.json() == {
         "status": "healthy",
         "service": "evaluation-lab-api",
-        "version": "0.1.0",
+        "version": "0.2.0",
     }
 
 
